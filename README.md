@@ -16,6 +16,10 @@ The ambition comes from [Compounding Engineering](https://grove.github.io/compou
 2. [Engineering by selection](essays/engineering-by-selection.md) — What would it take to compare several credible solutions before committing to one, and which choices cannot be delegated to a machine?
 3. [Software with an end date](essays/software-with-an-end-date.md) — If useful software could be economical for a shorter period, how would that change the way an organization makes commitments?
 
+4. [When implementation becomes abundant](essays/when-implementation-becomes-abundant.md) — What becomes scarce when producing software becomes cheap, and how should an organization investigate, make and revise commitments?
+
+[Research agenda: testing the consequences of cheaper implementation](research/testing-implementation-abundance.md) describes four proposed studies, including an extension to the second-capability protocol. No results are reported.
+
 The examples in these essays are thought experiments, not accounts of deployments or claims about measured productivity. Each explores a particular change in assumptions and follows its consequences.
 
 ## The companion publications
