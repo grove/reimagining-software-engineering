@@ -18,6 +18,9 @@ The ambition comes from [Compounding Engineering](https://grove.github.io/compou
 
 4. [When implementation becomes abundant](essays/when-implementation-becomes-abundant.md) — What becomes scarce when producing software becomes cheap, and how should an organization investigate, make and revise commitments?
 
+5. [Managing abundant execution and scarce judgment](essays/managing-abundant-execution-and-scarce-judgment.md) — Direct implementation capacity towards work the organization can responsibly absorb, and reduce the cost of consequential decisions.
+6. [How to operate a software farm](essays/how-to-operate-a-software-farm.md) — Maintain a small portfolio of worthwhile questions and connect investigations to the decisions they inform.
+
 [Research agenda: testing the consequences of cheaper implementation](research/testing-implementation-abundance.md) describes four proposed studies, including an extension to the second-capability protocol. No results are reported.
 
 The examples in these essays are thought experiments, not accounts of deployments or claims about measured productivity. Each explores a particular change in assumptions and follows its consequences.
