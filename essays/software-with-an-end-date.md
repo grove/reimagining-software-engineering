@@ -1,3 +1,10 @@
+---
+layout: essay
+title: "Software with an end date"
+description: "What could become worth doing if a useful piece of software only needed to last a few weeks?"
+permalink: /essays/software-with-an-end-date.html
+order: 3
+---
 # Software with an end date
 
 A railway line will be closed for six weeks while a bridge is repaired. The transport operator needs to arrange replacement buses. Passengers want to know which stops they should use, when a bus has left and whether a connection is likely to wait. The operator has good reasons not to commission a bespoke passenger service for every temporary closure. By the time a new system has been specified, built, checked and put into operation, much of the benefit may already have been lost.

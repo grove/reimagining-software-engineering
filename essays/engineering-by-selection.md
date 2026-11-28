@@ -1,3 +1,10 @@
+---
+layout: essay
+title: "Engineering by selection"
+description: "Compare credible solutions before committing to one. What would selection require, and which choices must remain with people?"
+permalink: /essays/engineering-by-selection.html
+order: 2
+---
 # Engineering by selection
 
 A community theatre has a problem with sold-out performances. People cancel their reservations on the day, yet seats remain empty. The box office maintains a waiting list and spends the afternoon telephoning people who may no longer be interested.

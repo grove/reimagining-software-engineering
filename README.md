@@ -2,6 +2,8 @@
 
 *Essays on how we might organize engineering if implementation were no longer its dominant expense.*
 
+Read the publication at [grove.github.io/reimagining-software-engineering](https://grove.github.io/reimagining-software-engineering/). The site uses GitHub Pages and Jekyll; the essays below are the source files.
+
 A great deal of software engineering is organized around the difficulty of changing software. We form teams, allocate budgets, maintain backlogs and negotiate priorities partly because making a change takes considerable time and effort. There are other reasons for these arrangements, and many will survive AI. But which ones?
 
 This collection begins with a question rather than a prediction: what would we design differently if making, comparing and verifying software changes became much cheaper? What new difficulties would become important? Which work would still need people, and what would those people need to understand?
@@ -24,6 +26,10 @@ The examples in these essays are thought experiments, not accounts of deployment
 - [Patterns of compounding engineering](https://grove.github.io/patterns-of-compounding-engineering/) describes practices that teams can adapt to their circumstances.
 
 This collection is about a different question: whether we should be doing the work in this form in the first place. Where a companion essay already explains a capability or practice, we link to it and examine what a different arrangement would make possible.
+
+## Publishing
+
+The site uses the Markdown essays, a small shared layout and a stylesheet. GitHub Pages runs Jekyll; no JavaScript, custom generator or additional application is needed. Edit the essays in `essays/`, preserving their front matter. The home page and reading order use that metadata. In **Settings → Pages**, select **GitHub Actions** as the publishing source for the checked-in workflow.
 
 ## About the collection
 
