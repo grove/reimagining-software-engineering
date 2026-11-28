@@ -12,15 +12,15 @@ permalink: /
     <div class="hero-rule" aria-hidden="true"></div>
     <p class="hero-question">What would we organize engineering around if implementation were no longer its dominant expense?</p>
     <p>A great deal of the way we work is shaped by the difficulty of changing software. Some of those arrangements will survive AI. Which ones would we design differently?</p>
-    <a class="read-link" href="#essays">Read the opening essays <span aria-hidden="true">↓</span></a>
+    <a class="read-link" href="#essays">Read the essays <span aria-hidden="true">↓</span></a>
   </div>
 </section>
 
 <section id="essays" class="shell reading-section" aria-labelledby="essays-title">
   <div class="section-heading">
     <p class="small-label">The collection</p>
-    <h2 id="essays-title">Opening essays</h2>
-    <p>Three thought experiments about what teams are given, how solutions are chosen, and how long software needs to be useful.</p>
+    <h2 id="essays-title">Essays</h2>
+    <p>Thought experiments about what teams are given, how solutions are chosen, how long software needs to be useful, and how engineering could change when implementation becomes abundant.</p>
   </div>
   <ol class="essay-list">
     {% assign essays = site.pages | where: 'layout', 'essay' | sort: 'order' %}
@@ -35,6 +35,7 @@ permalink: /
       </li>
     {% endfor %}
   </ol>
+  <p><a href="{{ '/research/testing-implementation-abundance.html' | relative_url }}">Research agenda: testing the consequences of cheaper implementation</a> — four proposed studies, not reported results.</p>
 </section>
 
 <section class="context" aria-labelledby="purpose-title">
