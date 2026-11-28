@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign essays = site.pages | where: 'layout', 'essay' | sort: 'order' %}
+<article class="essay">
+  <header class="essay-kicker">
+    <a href="{{ '/' | relative_url }}#essays">All essays</a>
+    <span>Essay {{ page.order }} · Thought experiment</span>
+  </header>
+  <div class="essay-prose">
+    {{ content }}
+  </div>
+  <nav class="essay-nav" aria-label="Continue reading">
+    {% for essay in essays %}
+      {% if essay.order == page.order %}
+        {% unless forloop.first %}
+          {% assign prev_index = forloop.index0 | minus: 1 %}
+          {% assign previous_essay = essays[prev_index] %}
+          <a href="{{ previous_essay.url | relative_url }}"><span class="small-label">Previous essay</span><span>{{ previous_essay.title }}</span></a>
+        {% endunless %}
+        {% unless forloop.last %}
+          {% assign next_index = forloop.index0 | plus: 1 %}
+          {% assign next_essay = essays[next_index] %}
+          <a href="{{ next_essay.url | relative_url }}"><span class="small-label">Next essay</span><span>{{ next_essay.title }}</span></a>
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+    <a href="{{ '/' | relative_url }}#essays"><span class="small-label">Collection</span><span>All essays</span></a>
+  </nav>
+</article>

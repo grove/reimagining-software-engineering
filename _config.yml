@@ -1,0 +1,14 @@
+title: Reimagining software engineering
+description: Essays on how we might organize engineering if implementation were no longer its dominant expense.
+url: https://grove.github.io
+baseurl: /reimagining-software-engineering
+lang: en
+markdown: kramdown
+kramdown:
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  syntax_highlighter_opts:
+    disable: true
+exclude:
+  - README.md
+  - EDITORIAL.md
+  - LICENSE

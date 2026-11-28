@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e7">
+  <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="{% if page.layout == 'essay' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/ink-and-ochre.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Reimagining software engineering home">
+        <span class="mark" aria-hidden="true">R<span>.</span></span>
+        <span class="wordmark-text">Reimagining<br>software engineering</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#essays">Essays</a>
+        <a href="https://grove.github.io/compounding-engineering/">Compounding Engineering</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">{{ content }}</main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div><a class="footer-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a><p>Part of <a href="https://grove.github.io/compounding-engineering/">Compounding Engineering</a>.</p></div>
+      <nav aria-label="About the publication">
+        <a href="https://github.com/grove/reimagining-software-engineering">Source</a>
+        <a href="https://github.com/grove/reimagining-software-engineering/blob/main/EDITORIAL.md">Editorial remit</a>
+        <a href="https://github.com/grove/reimagining-software-engineering/blob/main/LICENSE">Apache 2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

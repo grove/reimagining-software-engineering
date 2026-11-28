@@ -1,0 +1,59 @@
+---
+layout: default
+title: Reimagining software engineering
+permalink: /
+---
+<section class="shell hero" aria-labelledby="hero-title">
+  <div class="hero-main">
+    <p class="small-label">A companion to Compounding Engineering</p>
+    <h1 id="hero-title">Reimagining<br>software<br><em>engineering.</em></h1>
+  </div>
+  <div class="hero-aside">
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="hero-question">What would we organize engineering around if implementation were no longer its dominant expense?</p>
+    <p>A great deal of the way we work is shaped by the difficulty of changing software. Some of those arrangements will survive AI. Which ones would we design differently?</p>
+    <a class="read-link" href="#essays">Read the opening essays <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<section id="essays" class="shell reading-section" aria-labelledby="essays-title">
+  <div class="section-heading">
+    <p class="small-label">The collection</p>
+    <h2 id="essays-title">Opening essays</h2>
+    <p>Three thought experiments about what teams are given, how solutions are chosen, and how long software needs to be useful.</p>
+  </div>
+  <ol class="essay-list">
+    {% assign essays = site.pages | where: 'layout', 'essay' | sort: 'order' %}
+    {% for essay in essays %}
+      <li>
+        <span class="essay-number" aria-hidden="true">{% if essay.order < 10 %}0{% endif %}{{ essay.order }}</span>
+        <div>
+          <h3><a href="{{ essay.url | relative_url }}">{{ essay.title }}</a></h3>
+          <p>{{ essay.description }}</p>
+        </div>
+        <span class="essay-arrow" aria-hidden="true">↗</span>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="context" aria-labelledby="purpose-title">
+  <div class="shell context-inner">
+    <div><p class="small-label">Why this collection exists</p><h2 id="purpose-title">What changes when the cost of change changes?</h2></div>
+    <div>
+      <p>The ambition of <a href="https://grove.github.io/compounding-engineering/">Compounding Engineering</a> is to become ten times more effective at delivering valuable software outcomes with AI. We do not know whether that is attainable.</p>
+      <p>Here we question arrangements that a faster version of today's engineering might leave untouched. What work could cease to exist? Who would make the decisions? What could become worth doing?</p>
+      <p>The essays begin with hypothetical situations, not measured results. They explore alternatives and the conditions under which those alternatives would make sense.</p>
+    </div>
+  </div>
+</section>
+
+<section class="shell companions" aria-labelledby="companions-title">
+  <div class="section-heading"><p class="small-label">Read further</p><h2 id="companions-title">The companion publications</h2></div>
+  <div class="companion-list">
+    <article><h3><a href="https://grove.github.io/compounding-engineering/">Compounding Engineering</a></h3><p>The ambition, foundations and paths towards 10×.</p></article>
+    <article><h3><a href="https://grove.github.io/software-that-improves-with-age/">Software that improves with age</a></h3><p>How software can remain understandable, useful and adaptable.</p></article>
+    <article><h3><a href="https://grove.github.io/engineering-that-compounds/">Engineering that compounds</a></h3><p>How people and organizations become more capable through their work.</p></article>
+    <article><h3><a href="https://grove.github.io/patterns-of-compounding-engineering/">Patterns of compounding engineering</a></h3><p>Practices that teams can adapt to their circumstances.</p></article>
+  </div>
+</section>

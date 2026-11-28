@@ -1,3 +1,10 @@
+---
+layout: essay
+title: "What would we organize engineering around?"
+description: "What happens to the unit of work when a software change is only one possible answer to a problem?"
+permalink: /essays/what-would-we-organize-engineering-around.html
+order: 1
+---
 # What would we organize engineering around?
 
 Imagine a company that rents equipment to building contractors. Customers frequently need a machine for another day. At present they telephone the hire desk, where someone checks the next booking, agrees a new return time and adjusts the bill. A product manager has put self-service extensions on the backlog.
