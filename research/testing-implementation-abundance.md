@@ -81,14 +81,12 @@ Measure diagnostic correctness, time to recover, confidence calibration and tota
 
 These arrangements address different organizing questions. Their usefulness depends on the problem, evidence, authority and consequences involved.
 
-| Arrangement | Organizing question | Favorable conditions | Characteristic failure |
-| --- | --- | --- | --- |
-| Software factories | How does understood work proceed? | Clear intent and credible acceptance | Efficient delivery of unwanted changes |
-| Software farms | Which questions deserve investigation? | Useful uncertainty and accessible evidence | Findings exceed decision capacity |
-| Engineering by exception | Which decisions need intervention? | Bounded authority and capable recovery | Rare difficult cases overwhelm weakened expertise |
-| Engineering by selection | Which alternative deserves adoption? | Cheap candidates and discriminating comparison | Shared assumptions produce misleading agreement |
-| Continuous renewal | What should be retained or replaced? | Affordable migration and explicit continuity | Repeated rewrites add obligations |
-| Self-improving organizations | How should the arrangement change? | Outcome feedback and authority to revise | Local optimization protects a mistaken objective |
+- **Software factories:** How does understood work proceed? They favor clear intent and credible acceptance; the characteristic failure is efficient delivery of unwanted changes.
+- **Software farms:** Which questions deserve investigation? They favor useful uncertainty and accessible evidence; findings may exceed decision capacity.
+- **Engineering by exception:** Which decisions need intervention? It favors bounded authority and capable recovery; rare, difficult cases can overwhelm weakened expertise.
+- **Engineering by selection:** Which alternative deserves adoption? It favors cheap candidates and discriminating comparison; shared assumptions can produce misleading agreement.
+- **Continuous renewal:** What should be retained or replaced? It favors affordable migration and explicit continuity; repeated rewrites can add obligations.
+- **Self-improving organizations:** How should the arrangement change? They favor outcome feedback and authority to revise; local optimization can protect a mistaken objective.
 
 For the delivery company in the essay, a farm could investigate missed promises, selection could compare responses, a factory could implement the chosen response, exception policies could govern decisions, renewal could determine its lifetime, and improvement work could examine that arrangement. The configuration still needs a comparative economic case.
 
