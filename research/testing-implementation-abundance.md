@@ -100,6 +100,15 @@ The next research unit should be one consequential need followed through actual 
 - [Patterns of compounding engineering](https://grove.github.io/patterns-of-compounding-engineering/) asks which intervention survives comparison, including costs and stopping conditions.
 - [Compounding Engineering](https://grove.github.io/compounding-engineering/) asks what the result changes about a plausible route towards tenfold effectiveness.
 
+The other related projects contribute distinct tests to the same investigation:
+
+- [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation/blob/main/adaptive-value-creation.md#7-testable-propositions) examines whether evidence reaches the owner of a consequential decision, whether dependent work adapts, and whether the shared outcome improves.
+- [Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) examines whether technical findings lead to justified changes of direction, including when the build is green.
+- [Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering/blob/main/research/README.md) offers a local comparison for recoverability, independent assurance and a changed practice on unfamiliar work.
+- [Software Engineering for the AI Age](https://github.com/grove/software-engineering-for-the-ai-age/blob/main/reader-review.md) proposes observing human reasoning on unfamiliar situations, separately from evaluating the agent.
+
+A useful sequence could begin with an architectural or process change and a comparison under the same accepted requirements. Introduce a later, previously undisclosed need to test capability inheritance, or an authorized change in intent to test the interface. For a study of expertise, observe human reasoning with the appropriate support and a separate measure of transfer; do not aggregate it with agent performance. Follow the relevant product decision and outcome evidence before claiming organizational value. The earlier [second-capability pilot](https://grove.github.io/engineering-that-compounds/research/second-capability.html) provides a proposed comparison for the distinct later capability. Study one contrast at a time rather than attributing the effects of an entire bundle to any named methodology. Retain unfavorable, missing and inconclusive observations.
+
 Carry forward the hypothesis, the observation that contradicted it, the decision that changed, the total costs and the remaining uncertainty. A practical pattern should emerge only when an intervention has enough evidence to explain where it helps and where it does not. No additional essay is required merely to keep every publication active.
 
 The [foundations](https://grove.github.io/compounding-engineering/foundations.html), [six mechanisms](https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html) and [evidence guide](https://grove.github.io/compounding-engineering/evidence.html) set out the wider ambition and the distinctions these studies inherit.
