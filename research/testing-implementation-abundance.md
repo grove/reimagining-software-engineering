@@ -94,6 +94,16 @@ For the delivery company in the essay, a farm could investigate missed promises,
 
 The next research unit should be one consequential need followed through actual use and a later change in conditions.
 
+### Choose a reference case before investigating
+
+A suitable case is an authorized engineering initiative with a worthwhile need, an inspectable starting state, an actual decision to make and retained evidence of the consequences. Select it with the responsible project owner. Prefer a case with a genuine alternative, a useful subsequent task and the ability to account for failures, waiting and human effort. Use public or appropriately authorized evidence; do not publish confidential records or nominate a project without agreement.
+
+Keep one record in the owning project's existing issue or research notes. Establish the scope and exact revision, original intent and accepted obligations, alternatives considered, actual observations and decision, total known costs, and what remains unknown. Distinguish a historical observation from a newly reproduced result. A retrospective can reveal a useful hypothesis but cannot establish the causal effect of a method.
+
+For a prospective continuation, register one comparison at a time before seeing results. For example, test whether a reviewed reusable verification asset makes a distinct, previously undisclosed verification capability cheaper or better to develop than ordinary practice. Both conditions retain the same governing context, acceptance, tools, authority and required assurance; freeze budgets and stopping rules, use independent expected results, preserve failed attempts, and count adaptation, review and upkeep. Use the existing second-capability protocol linked below. Separately test recovery, technical judgment, human understanding or cross-disciplinary outcomes only when the corresponding question warrants it. Do not treat a successful local engineering result as evidence of customer value or human learning.
+
+The reference case remains to be selected. No new observations or study results are claimed.
+
 - [Reimagining software engineering](../) asks how investigation should become an authorized commitment.
 - [Software that improves with age](https://grove.github.io/software-that-improves-with-age/) asks which boundaries preserve promises while implementations change or end.
 - [Engineering that compounds](https://grove.github.io/engineering-that-compounds/) asks whether other people can use and revise the retained understanding.
