@@ -39,6 +39,10 @@ There must be some basis for comparison independent of the alternatives themselv
 
 Even then the answer may not be determinate. The theatre may have to decide that it would rather leave an occasional seat empty than favor people who can reply to a notification within seconds. That is a legitimate choice. It should be made by the people accountable for the service.
 
+The theatre need not authorize three production systems in order to learn which allocation rule is promising. It could first investigate what people actually need, then compare small credible representations of the alternatives under a few agreed scenarios. A comparison may expose a question of fairness that only the theatre can settle. Someone must decide which rule the theatre will commit to before engineering takes responsibility for delivering it.
+
+[Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering) describes how to carry an authorized outcome through delivery, preserving acceptance and the evidence needed to recover unfinished work. [Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) explores how technical findings can lead to a better route to that outcome. Neither eliminates the need to distinguish an exploratory assignment from a commitment. [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation) considers what happens when the engineering findings and product decisions arrive at different times. If the theatre changes the allocation rule, affected prototypes and their comparisons need reconsideration; a passing check against the old rule settles nothing about the new one.
+
 ## The burden of alternatives
 
 Selection is work. Producing five plausible candidates instead of one can be a poor bargain if each needs a week of expert scrutiny. It is worse if the organization subsequently maintains all five.
